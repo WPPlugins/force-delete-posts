@@ -1,0 +1,23 @@
+=== Force Delete Posts ===
+Contributors: gingeds
+Tags: force, delete, posts, post, trash
+Requires at least: 4.0.0
+Tested up to: 5.1.1
+Requires PHP: 5.6
+Stable tag: trunk
+
+Deleting Posts has never been so fast!
+
+This plugin is lightweight - adding the ability for administrators to instantly delete posts by adding a Force Delete Icon to the Post List for Pages, Posts, and all Custom Post Types.
+
+== Installation ==
+Activate and you're set!
+
+== Contribute ==
+Visit the GitHub repo here: https://github.com/liamstewart23/WordPressForceDeletePost
+
+== Changelog ==
+ = 1.1.0 =
+ * Codebase cleanup
+ = 1.0.0 =
+ * Initial Release
