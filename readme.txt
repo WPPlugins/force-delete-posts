@@ -2,7 +2,7 @@
 Contributors: gingeds
 Tags: force, delete, posts, post, trash, skip
 Requires at least: 4.0.0
-Tested up to: 5.9.3
+Tested up to: 7.2
 Requires PHP: 5.6
 Stable tag: trunk
 
@@ -17,6 +17,9 @@ Activate and you're set!
 - One Click delete posts & pages
 - Instantly Skip Trash
 - Simple UI / UX
+
+== Found an issue? ==
+<a href="https://github.com/liamstewart23/WordPressForceDeletePost/issues">Click here to report an issue</a>
 
 == Contribute ==
 <a href="https://github.com/liamstewart23/WordPressForceDeletePost">Visit the GitHub repo here</a>
